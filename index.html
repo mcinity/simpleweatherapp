@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <img src="icons/app-icon.png" alt="Weather App Logo" class="app-logo">
+      <h1>Simple Weather App</h1>
+    </div>
+
+    <!-- Search box -->
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter City">
+      <button id="searchBtn" type="button">Search</button>
+    </div>
+    
+    <!-- Weather info -->
+    <div class="weather" id="weather"></div>
+    
+    <!-- Unit toggle -->
+    <button id="unit-toggle" type="button">Switch to °F</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+/* Background gradient */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #2ecc71, #f1c40f);
+}
+
+/* Centered app container */
+.app {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.2);
+  max-width: 450px;
+  width: 90%;
+}
+
+/* Title */
+h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #fff;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+
+/* Search box layout */
+.search-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Input field */
+input[type="text"] {
+  padding: 12px;
+  width: 100%;
+  max-width: 300px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #333;
+  outline: none;
+  margin-right: 10px;
+}
+
+/* Buttons */
+button {
+  padding: 10px 18px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #3498db;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+/* Weather logo */
+.app-logo img.weather-icon {
+  width: 90px;
+  height: 90px;
+  margin: 15px auto;
+  display: block;
+}
+
+/* Weather info */
+.weather {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  color: #fff;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  input[type="text"] {
+    max-width: 200px;
+    font-size: 0.9rem;
+  }
+
+  button {
+    font-size: 0.9rem;
+    padding: 8px 15px;
+  }
+
+  .app-logo img.weather-icon {
+    width: 70px;
+    height: 70px;
+    position: relative;
+    top: -2vh;
+    left: -5vh;
+  }
+
+  .weather {
+    font-size: 1rem;
+  }
+}
+
+/* Header with logo + title */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* centers both together */
+    gap: 10px; /* space between logo and text */
+    margin-bottom: 20px;
+}
+
+.app-logo {
+    width: 50px;   /* adjust size */
+    height: 50px;
+}
